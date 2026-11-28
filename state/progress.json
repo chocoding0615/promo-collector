@@ -560,18 +560,21 @@
    "done": {}
   },
   "여행|광화문": {
-   "kept": 24,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "카페·음식·공간|창가 카페 좌석": {
-   "kept": 15,
+   "kept": 18,
    "offset": {
-    "wikimedia": 49
+    "wikimedia": 49,
+    "pixabay": 30
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "반려동물|시바견": {
    "kept": 40,
@@ -583,25 +586,25 @@
    "done": {}
   },
   "책·독서|책과 커피": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "심리·생활|촛불": {
-   "kept": 29,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "인테리어·룸투어|미니멀 인테리어": {
-   "kept": 21,
+   "kept": 30,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -613,9 +616,9 @@
    "done": {}
   },
   "뉴스·일반 배경|마이크": {
-   "kept": 14,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -629,9 +632,9 @@
    "done": {}
   },
   "비즈니스·경제|동전": {
-   "kept": 16,
+   "kept": 25,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2317,5 +2320,5 @@
    "done": {}
   }
  },
- "rr": 361
+ "rr": 371
 }
