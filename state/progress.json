@@ -2189,17 +2189,19 @@
    "done": {}
   },
   "여행|왓아룬": {
-   "kept": 23,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "openverse": 20
    },
    "done": {}
   },
   "뉴스·일반 배경|빙판길": {
-   "kept": 7,
+   "kept": 30,
    "offset": {
-    "pixabay": 30
+    "pixabay": 60,
+    "wikimedia": 50,
+    "openverse": 20
    },
    "done": {}
   },
@@ -2227,17 +2229,17 @@
    "done": {}
   },
   "뉴스·일반 배경|미세먼지": {
-   "kept": 6,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "openverse": 20
    },
    "done": {}
   },
   "여행|빅토리아 하버": {
-   "kept": 18,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "openverse": 20
    },
    "done": {}
@@ -2250,9 +2252,10 @@
    "done": {}
   },
   "여행|타임스스퀘어": {
-   "kept": 19,
+   "kept": 29,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "openverse": 20
    },
    "done": {}
   },
@@ -2429,5 +2432,5 @@
    }
   }
  },
- "rr": 565
+ "rr": 576
 }
