@@ -1692,19 +1692,19 @@
    "done": {}
   },
   "카페·음식·공간|떡볶이": {
-   "kept": 34,
+   "kept": 40,
    "offset": {
-    "pixabay": 16,
-    "openverse": 2,
-    "wikimedia": 50
+    "pixabay": 32,
+    "openverse": 4,
+    "wikimedia": 100
    },
    "done": {}
   },
   "반려동물|강아지 장난감": {
-   "kept": 16,
+   "kept": 40,
    "offset": {
-    "openverse": 20,
-    "wikimedia": 50
+    "openverse": 40,
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1739,9 +1739,9 @@
    "done": {}
   },
   "카페·음식·공간|라면": {
-   "kept": 12,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1755,9 +1755,9 @@
    "done": {}
   },
   "심리·생활|눈 내린 풍경": {
-   "kept": 24,
+   "kept": 38,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2364,5 +2364,5 @@
    "done": {}
   }
  },
- "rr": 503
+ "rr": 513
 }
