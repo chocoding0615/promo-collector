@@ -1153,9 +1153,11 @@
    "done": {}
   },
   "쇼핑·선물|생일 케이크": {
-   "kept": 18,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1169,9 +1171,9 @@
    "done": {}
   },
   "자기계발·루틴|달력": {
-   "kept": 4,
+   "kept": 6,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1187,7 +1189,9 @@
    "offset": {
     "wikimedia": 5
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "반려동물|햄스터": {
    "kept": 40,
@@ -1199,16 +1203,16 @@
    "done": {}
   },
   "책·독서|오래된 책": {
-   "kept": 14,
+   "kept": 26,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "심리·생활|구름": {
-   "kept": 30,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1229,16 +1233,16 @@
    "done": {}
   },
   "뉴스·일반 배경|컨테이너 항구": {
-   "kept": 22,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "문화·취미·전시|퍼즐": {
    "kept": 0,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2340,5 +2344,5 @@
    "done": {}
   }
  },
- "rr": 436
+ "rr": 448
 }

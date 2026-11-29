@@ -1,23 +1,23 @@
 {
-  "kept": 35,
-  "rejected": 108,
-  "uploaded": 35,
+  "kept": 44,
+  "rejected": 99,
+  "uploaded": 44,
   "reasons": {
-    "그림·삽화·AI풍": 83,
-    "중복": 5,
-    "너무 작음": 32,
-    "얼굴 있음": 21,
-    "글자·로고·워터마크": 20
+    "그림·삽화·AI풍": 90,
+    "너무 작음": 25,
+    "얼굴 있음": 19,
+    "글자·로고·워터마크": 52,
+    "중복": 5
   },
   "by_source": {
-    "openverse": 7,
     "pixabay": 11,
+    "openverse": 7,
     "wikimedia": 125
   },
   "kept_by_source": {
+    "pixabay": 6,
     "openverse": 4,
-    "pixabay": 5,
-    "wikimedia": 26
+    "wikimedia": 34
   },
   "caps": {
     "wikimedia": 125,
@@ -36,13 +36,13 @@
   },
   "wishes": 0,
   "reject_samples": [
-    "그림·삽화·AI풍",
-    "글자·로고·워터마크"
+    "너무 작음",
+    "얼굴 있음"
   ],
   "took": {
     "wikimedia": 125,
     "pixabay": 11,
     "openverse": 7
   },
-  "at": "2026-11-29T02:36:08.155911+00:00"
+  "at": "2026-11-29T03:05:53.300994+00:00"
 }
