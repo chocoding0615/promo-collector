@@ -1520,55 +1520,57 @@
    "done": {}
   },
   "심리·생활|공원 벤치": {
-   "kept": 18,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
   "인테리어·룸투어|원목 가구": {
-   "kept": 24,
+   "kept": 30,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "건강·운동|채소": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "뉴스·일반 배경|태양광 패널": {
-   "kept": 19,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "문화·취미·전시|서예 붓": {
-   "kept": 16,
+   "kept": 30,
    "offset": {
     "pixabay": 30,
     "openverse": 19,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "비즈니스·경제|택배 상자": {
-   "kept": 27,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "쇼핑·선물|크리스마스 선물": {
-   "kept": 11,
+   "kept": 20,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2358,5 +2360,5 @@
    "done": {}
   }
  },
- "rr": 482
+ "rr": 489
 }
