@@ -2100,11 +2100,14 @@
    "done": {}
   },
   "뉴스·일반 배경|원화 지폐": {
-   "kept": 0,
+   "kept": 2,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30
    },
-   "done": {}
+   "done": {
+    "openverse": true
+   }
   },
   "여행|사그라다 파밀리아": {
    "kept": 30,
@@ -2115,18 +2118,18 @@
    "done": {}
   },
   "뉴스·일반 배경|동전": {
-   "kept": 23,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "pixabay": 30,
     "openverse": 20
    },
    "done": {}
   },
   "여행|도쿄타워": {
-   "kept": 21,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2153,17 +2156,19 @@
    "done": {}
   },
   "여행|오사카성": {
-   "kept": 13,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "openverse": 20
    },
    "done": {}
   },
   "뉴스·일반 배경|집 열쇠": {
-   "kept": 2,
+   "kept": 20,
    "offset": {
-    "pixabay": 30
+    "pixabay": 30,
+    "wikimedia": 50,
+    "openverse": 20
    },
    "done": {}
   },
@@ -2424,5 +2429,5 @@
    }
   }
  },
- "rr": 555
+ "rr": 565
 }
