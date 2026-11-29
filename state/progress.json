@@ -570,11 +570,11 @@
    "done": {}
   },
   "카페·음식·공간|창가 카페 좌석": {
-   "kept": 32,
+   "kept": 39,
    "offset": {
     "wikimedia": 49,
-    "pixabay": 60,
-    "openverse": 12
+    "pixabay": 90,
+    "openverse": 24
    },
    "done": {
     "wikimedia": true
@@ -636,9 +636,9 @@
    "done": {}
   },
   "비즈니스·경제|동전": {
-   "kept": 26,
+   "kept": 28,
    "offset": {
-    "wikimedia": 250
+    "wikimedia": 300
    },
    "done": {}
   },
@@ -742,9 +742,9 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 8,
+   "kept": 10,
    "offset": {
-    "wikimedia": 250
+    "wikimedia": 300
    },
    "done": {}
   },
@@ -1006,9 +1006,9 @@
    "done": {}
   },
   "책·독서|책갈피": {
-   "kept": 10,
+   "kept": 14,
    "offset": {
-    "wikimedia": 250
+    "wikimedia": 300
    },
    "done": {}
   },
@@ -2480,5 +2480,5 @@
    }
   }
  },
- "rr": 1545
+ "rr": 1601
 }
