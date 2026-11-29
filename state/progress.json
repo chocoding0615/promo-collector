@@ -1027,16 +1027,16 @@
    "done": {}
   },
   "뉴스·일반 배경|법원": {
-   "kept": 7,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "문화·취미·전시|레코드판": {
-   "kept": 27,
+   "kept": 30,
    "offset": {
-    "pixabay": 30,
+    "pixabay": 60,
     "openverse": 20,
     "wikimedia": 50
    },
@@ -1050,9 +1050,11 @@
    "done": {}
   },
   "쇼핑·선물|손목시계": {
-   "kept": 8,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1066,9 +1068,9 @@
    "done": {}
   },
   "자기계발·루틴|모래시계": {
-   "kept": 21,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1080,9 +1082,9 @@
    "done": {}
   },
   "카페·음식·공간|마카롱": {
-   "kept": 3,
+   "kept": 15,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2336,5 +2338,5 @@
    "done": {}
   }
  },
- "rr": 419
+ "rr": 428
 }
