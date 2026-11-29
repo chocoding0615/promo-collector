@@ -1407,11 +1407,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 2,
+   "kept": 4,
    "offset": {
-    "openverse": 20,
-    "pixabay": 30,
-    "wikimedia": 50
+    "openverse": 40,
+    "pixabay": 60,
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1427,12 +1427,14 @@
    "offset": {
     "wikimedia": 2
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "건강·운동|견과류": {
-   "kept": 11,
+   "kept": 26,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1460,9 +1462,9 @@
    "done": {}
   },
   "쇼핑·선물|장바구니": {
-   "kept": 2,
+   "kept": 21,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2351,5 +2353,5 @@
    "done": {}
   }
  },
- "rr": 468
+ "rr": 476
 }
