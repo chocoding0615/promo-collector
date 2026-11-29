@@ -1260,11 +1260,11 @@
    "done": {}
   },
   "비즈니스·경제|서류": {
-   "kept": 27,
+   "kept": 30,
    "offset": {
-    "pixabay": 60,
-    "openverse": 40,
-    "wikimedia": 150
+    "pixabay": 90,
+    "openverse": 60,
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -1285,9 +1285,9 @@
    "done": {}
   },
   "자기계발·루틴|운동화": {
-   "kept": 28,
+   "kept": 30,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -1422,11 +1422,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 4,
+   "kept": 5,
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -1532,9 +1532,9 @@
    "done": {}
   },
   "책·독서|책 속 말린 꽃": {
-   "kept": 22,
+   "kept": 29,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 184
    },
    "done": {}
   },
@@ -1651,11 +1651,11 @@
    }
   },
   "문화·취미·전시|그림 도구": {
-   "kept": 19,
+   "kept": 24,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -2471,5 +2471,5 @@
    }
   }
  },
- "rr": 1040
+ "rr": 1089
 }
