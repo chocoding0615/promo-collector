@@ -1312,16 +1312,18 @@
    "done": {}
   },
   "심리·생활|꽃밭": {
-   "kept": 37,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 50,
+    "pixabay": 30
    },
    "done": {}
   },
   "인테리어·룸투어|발코니": {
-   "kept": 23,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 50,
+    "pixabay": 30
    },
    "done": {}
   },
@@ -1335,32 +1337,33 @@
    "done": {}
   },
   "뉴스·일반 배경|공항": {
-   "kept": 28,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "문화·취미·전시|뜨개질": {
-   "kept": 11,
+   "kept": 20,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "openverse": 20
    },
    "done": {}
   },
   "비즈니스·경제|코워킹 스페이스": {
-   "kept": 0,
+   "kept": 21,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "쇼핑·선물|포장지": {
-   "kept": 19,
+   "kept": 29,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2346,5 +2349,5 @@
    "done": {}
   }
  },
- "rr": 455
+ "rr": 463
 }
