@@ -965,9 +965,11 @@
    "done": {}
   },
   "자기계발·루틴|포스트잇": {
-   "kept": 2,
+   "kept": 10,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
@@ -988,16 +990,16 @@
    "done": {}
   },
   "반려동물|낮잠 자는 고양이": {
-   "kept": 27,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "책·독서|책갈피": {
-   "kept": 0,
+   "kept": 2,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1011,9 +1013,9 @@
    "done": {}
   },
   "인테리어·룸투어|소파": {
-   "kept": 24,
+   "kept": 28,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2334,5 +2336,5 @@
    "done": {}
   }
  },
- "rr": 411
+ "rr": 419
 }
