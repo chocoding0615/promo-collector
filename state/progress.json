@@ -193,11 +193,11 @@
    "done": {}
   },
   "자기계발·루틴|체크리스트": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
-    "wikimedia": 200,
-    "pixabay": 30,
-    "openverse": 20
+    "wikimedia": 250,
+    "pixabay": 60,
+    "openverse": 40
    },
    "done": {}
   },
@@ -426,11 +426,11 @@
    }
   },
   "비즈니스·경제|차트 서류": {
-   "kept": 19,
+   "kept": 24,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 200
+    "wikimedia": 250
    },
    "done": {}
   },
@@ -558,7 +558,7 @@
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 200
+    "wikimedia": 250
    },
    "done": {}
   },
@@ -638,7 +638,7 @@
   "비즈니스·경제|동전": {
    "kept": 26,
    "offset": {
-    "wikimedia": 200
+    "wikimedia": 250
    },
    "done": {}
   },
@@ -2473,5 +2473,5 @@
    }
   }
  },
- "rr": 1197
+ "rr": 1259
 }
