@@ -659,11 +659,11 @@
    "done": {}
   },
   "자기계발·루틴|정돈된 책상": {
-   "kept": 12,
+   "kept": 14,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 30,
-    "openverse": 5
+    "pixabay": 60,
+    "openverse": 10
    },
    "done": {
     "wikimedia": true
@@ -703,7 +703,7 @@
    "kept": 26,
    "offset": {
     "wikimedia": 38,
-    "openverse": 20
+    "openverse": 32
    },
    "done": {
     "wikimedia": true
@@ -742,9 +742,9 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 6,
+   "kept": 8,
    "offset": {
-    "wikimedia": 200
+    "wikimedia": 250
    },
    "done": {}
   },
@@ -1006,9 +1006,9 @@
    "done": {}
   },
   "책·독서|책갈피": {
-   "kept": 9,
+   "kept": 10,
    "offset": {
-    "wikimedia": 200
+    "wikimedia": 250
    },
    "done": {}
   },
@@ -1157,9 +1157,9 @@
    "done": {}
   },
   "비즈니스·경제|명함": {
-   "kept": 17,
+   "kept": 18,
    "offset": {
-    "wikimedia": 200
+    "wikimedia": 250
    },
    "done": {}
   },
@@ -2473,5 +2473,5 @@
    }
   }
  },
- "rr": 1259
+ "rr": 1324
 }
