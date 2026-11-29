@@ -659,9 +659,11 @@
    "done": {}
   },
   "자기계발·루틴|정돈된 책상": {
-   "kept": 7,
+   "kept": 12,
    "offset": {
-    "wikimedia": 12
+    "wikimedia": 12,
+    "pixabay": 30,
+    "openverse": 5
    },
    "done": {
     "wikimedia": true
@@ -698,9 +700,10 @@
    "done": {}
   },
   "심리·생활|포근한 담요": {
-   "kept": 24,
+   "kept": 26,
    "offset": {
-    "wikimedia": 38
+    "wikimedia": 38,
+    "openverse": 20
    },
    "done": {
     "wikimedia": true
@@ -739,9 +742,9 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 5,
+   "kept": 6,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -801,9 +804,9 @@
    "done": {}
   },
   "심리·생활|머그컵": {
-   "kept": 29,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -899,9 +902,9 @@
    "done": {}
   },
   "책·독서|만년필": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -956,10 +959,10 @@
    }
   },
   "쇼핑·선물|액세서리": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
     "openverse": 20,
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -971,9 +974,9 @@
    "done": {}
   },
   "자기계발·루틴|포스트잇": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
-    "wikimedia": 150,
+    "wikimedia": 200,
     "pixabay": 60,
     "openverse": 40
    },
@@ -1003,9 +1006,9 @@
    "done": {}
   },
   "책·독서|책갈피": {
-   "kept": 8,
+   "kept": 9,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -2466,5 +2469,5 @@
    }
   }
  },
- "rr": 963
+ "rr": 1009
 }
