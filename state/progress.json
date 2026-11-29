@@ -1478,39 +1478,44 @@
    "done": {}
   },
   "자기계발·루틴|명상 쿠션": {
-   "kept": 12,
+   "kept": 17,
    "offset": {
-    "wikimedia": 37
+    "wikimedia": 37,
+    "pixabay": 30,
+    "openverse": 2
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "여행|감천문화마을": {
-   "kept": 22,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "카페·음식·공간|피자": {
-   "kept": 4,
+   "kept": 33,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "openverse": 20
    },
    "done": {}
   },
   "반려동물|금붕어": {
-   "kept": 26,
+   "kept": 40,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "책·독서|책 속 말린 꽃": {
-   "kept": 10,
+   "kept": 14,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2353,5 +2358,5 @@
    "done": {}
   }
  },
- "rr": 476
+ "rr": 482
 }
