@@ -1368,16 +1368,18 @@
    "done": {}
   },
   "시즌·이벤트|졸업 학사모": {
-   "kept": 13,
+   "kept": 29,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
   "자기계발·루틴|물 한 잔": {
-   "kept": 10,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1389,18 +1391,18 @@
    "done": {}
   },
   "카페·음식·공간|파스타": {
-   "kept": 33,
+   "kept": 40,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "반려동물|앵무새": {
-   "kept": 21,
+   "kept": 27,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2349,5 +2351,5 @@
    "done": {}
   }
  },
- "rr": 463
+ "rr": 468
 }
