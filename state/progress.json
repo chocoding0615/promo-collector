@@ -2260,16 +2260,19 @@
    "done": {}
   },
   "뉴스·일반 배경|스마트폰 알림": {
-   "kept": 7,
+   "kept": 16,
    "offset": {
-    "pixabay": 30
+    "pixabay": 60,
+    "wikimedia": 5
    },
-   "done": {}
+   "done": {
+    "openverse": true
+   }
   },
   "여행|자유의 여신상": {
-   "kept": 21,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "openverse": 20
    },
    "done": {}
@@ -2280,7 +2283,8 @@
     "pixabay": 30
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "여행|타워브리지": {
@@ -2291,9 +2295,9 @@
    "done": {}
   },
   "뉴스·일반 배경|택배 상자": {
-   "kept": 15,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2312,35 +2316,39 @@
    "done": {}
   },
   "여행|쾰른 대성당": {
-   "kept": 28,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "openverse": 20
    },
    "done": {}
   },
   "뉴스·일반 배경|빈 교실": {
-   "kept": 4,
+   "kept": 30,
    "offset": {
-    "pixabay": 30
+    "pixabay": 30,
+    "wikimedia": 50
    },
    "done": {}
   },
   "여행|산토리니": {
-   "kept": 23,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "openverse": 20
    },
    "done": {}
   },
   "뉴스·일반 배경|시험장 책상": {
-   "kept": 2,
+   "kept": 6,
    "offset": {
     "wikimedia": 3,
-    "pixabay": 30
+    "pixabay": 30,
+    "openverse": 5
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "여행|융프라우": {
    "kept": 30,
@@ -2350,9 +2358,9 @@
    "done": {}
   },
   "뉴스·일반 배경|결혼반지": {
-   "kept": 19,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2366,9 +2374,9 @@
   "뉴스·일반 배경|아기 신발": {
    "kept": 22,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "pixabay": 30,
-    "openverse": 20
+    "openverse": 40
    },
    "done": {}
   },
@@ -2432,5 +2440,5 @@
    }
   }
  },
- "rr": 576
+ "rr": 591
 }
