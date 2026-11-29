@@ -1598,9 +1598,11 @@
    "done": {}
   },
   "카페·음식·공간|비빔밥": {
-   "kept": 12,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 17
    },
    "done": {}
   },
@@ -1614,25 +1616,25 @@
    "done": {}
   },
   "심리·생활|빈 의자": {
-   "kept": 34,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "뉴스·일반 배경|경찰 단속": {
-   "kept": 26,
+   "kept": 28,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 53
    },
    "done": {}
   },
   "문화·취미·전시|그림 도구": {
-   "kept": 5,
+   "kept": 11,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1648,7 +1650,9 @@
    "offset": {
     "wikimedia": 44
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "반려동물|거북이": {
    "kept": 40,
@@ -1660,9 +1664,9 @@
    "done": {}
   },
   "심리·생활|나무 한 그루": {
-   "kept": 32,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1674,9 +1678,9 @@
    "done": {}
   },
   "문화·취미·전시|캠핑": {
-   "kept": 1,
+   "kept": 13,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2360,5 +2364,5 @@
    "done": {}
   }
  },
- "rr": 489
+ "rr": 503
 }
