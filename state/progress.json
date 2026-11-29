@@ -2052,41 +2052,41 @@
    "done": {}
   },
   "카페·음식·공간|아이스크림": {
-   "kept": 35,
+   "kept": 40,
    "offset": {
-    "pixabay": 30,
-    "openverse": 20,
-    "wikimedia": 50
+    "pixabay": 60,
+    "openverse": 40,
+    "wikimedia": 100
    },
    "done": {}
   },
   "뉴스·일반 배경|국회 본회의장": {
-   "kept": 19,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "pixabay": 30,
     "openverse": 20
    },
    "done": {}
   },
   "여행|루브르 박물관": {
-   "kept": 14,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "카페·음식·공간|팬케이크": {
-   "kept": 17,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "뉴스·일반 배경|투표함": {
    "kept": 24,
    "offset": {
-    "wikimedia": 50,
+    "wikimedia": 100,
     "pixabay": 30,
     "openverse": 20
    },
@@ -2370,7 +2370,59 @@
     "wikimedia": 41
    },
    "done": {}
+  },
+  "wish|주문진해변": {
+   "kept": 6,
+   "offset": {
+    "wikimedia": 39
+   },
+   "done": {}
+  },
+  "wish|안목해변": {
+   "kept": 6,
+   "offset": {
+    "wikimedia": 21
+   },
+   "done": {}
+  },
+  "wish|동화가든": {
+   "kept": 0,
+   "offset": {},
+   "done": {
+    "wikimedia": true,
+    "openverse": true
+   }
+  },
+  "wish|강릉중앙시장": {
+   "kept": 6,
+   "offset": {
+    "wikimedia": 50
+   },
+   "done": {}
+  },
+  "wish|속초해수욕장": {
+   "kept": 6,
+   "offset": {
+    "wikimedia": 50
+   },
+   "done": {}
+  },
+  "wish|청초호유원지": {
+   "kept": 0,
+   "offset": {},
+   "done": {
+    "wikimedia": true,
+    "openverse": true
+   }
+  },
+  "wish|속초관광수산시장": {
+   "kept": 0,
+   "offset": {},
+   "done": {
+    "wikimedia": true,
+    "openverse": true
+   }
   }
  },
- "rr": 548
+ "rr": 555
 }

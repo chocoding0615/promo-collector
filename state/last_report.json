@@ -1,22 +1,22 @@
 {
-  "kept": 53,
-  "rejected": 90,
-  "uploaded": 53,
+  "kept": 79,
+  "rejected": 64,
+  "uploaded": 79,
   "reasons": {
+    "그림·삽화·AI풍": 49,
     "얼굴 있음": 14,
-    "그림·삽화·AI풍": 65,
-    "너무 작음": 33,
-    "중복": 1,
-    "글자·로고·워터마크": 6
+    "중복": 5,
+    "너무 작음": 6,
+    "글자·로고·워터마크": 1
   },
   "by_source": {
+    "wikimedia": 125,
     "pixabay": 11,
-    "openverse": 7,
-    "wikimedia": 125
+    "openverse": 7
   },
   "kept_by_source": {
-    "pixabay": 7,
-    "wikimedia": 46
+    "wikimedia": 77,
+    "pixabay": 2
   },
   "caps": {
     "wikimedia": 125,
@@ -33,12 +33,21 @@
     "너무 작음": 0,
     "주제와 약함": 0
   },
-  "wishes": 0,
+  "wishes": 7,
+  "wish_status": {
+    "주문진해변": "완료(6)",
+    "Anmok Beach": "완료(6)",
+    "동화가든": "못 찾음(0)",
+    "Gangneung Joongang Market": "완료(6)",
+    "Sokcho Beach": "완료(6)",
+    "청초호유원지": "못 찾음(0)",
+    "속초관광수산시장": "못 찾음(0)"
+  },
   "reject_samples": [],
   "took": {
     "wikimedia": 125,
     "pixabay": 11,
     "openverse": 7
   },
-  "at": "2026-11-29T08:44:35.591901+00:00"
+  "at": "2026-11-29T09:15:09.152096+00:00"
 }
