@@ -1303,9 +1303,10 @@
    "done": {}
   },
   "반려동물|토끼": {
-   "kept": 34,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 100,
+    "pixabay": 30
    },
    "done": {}
   },
@@ -1351,33 +1352,34 @@
    "done": {}
   },
   "문화·취미·전시|뜨개질": {
-   "kept": 20,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100,
-    "openverse": 20
+    "wikimedia": 150,
+    "openverse": 40,
+    "pixabay": 30
    },
    "done": {}
   },
   "비즈니스·경제|코워킹 스페이스": {
-   "kept": 21,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
   "쇼핑·선물|포장지": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
   "시즌·이벤트|졸업 학사모": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100,
+    "wikimedia": 150,
     "pixabay": 30,
     "openverse": 20
    },
@@ -1407,9 +1409,9 @@
    "done": {}
   },
   "반려동물|앵무새": {
-   "kept": 27,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1418,7 +1420,7 @@
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -2451,5 +2453,5 @@
    }
   }
  },
- "rr": 748
+ "rr": 765
 }
