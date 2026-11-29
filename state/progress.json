@@ -1762,9 +1762,9 @@
    "done": {}
   },
   "뉴스·일반 배경|교통사고": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1785,16 +1785,18 @@
    "done": {}
   },
   "카페·음식·공간|샐러드": {
-   "kept": 15,
+   "kept": 38,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
   "반려동물|반려견 간식": {
-   "kept": 6,
+   "kept": 29,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1822,9 +1824,9 @@
    "done": {}
   },
   "카페·음식·공간|스테이크": {
-   "kept": 4,
+   "kept": 16,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2364,5 +2366,5 @@
    "done": {}
   }
  },
- "rr": 513
+ "rr": 522
 }
