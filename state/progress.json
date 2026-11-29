@@ -1661,12 +1661,14 @@
    "done": {}
   },
   "카페·음식·공간|김치찌개": {
-   "kept": 16,
+   "kept": 21,
    "offset": {
-    "wikimedia": 44
+    "wikimedia": 44,
+    "pixabay": 30
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "반려동물|거북이": {
@@ -1693,9 +1695,10 @@
    "done": {}
   },
   "문화·취미·전시|캠핑": {
-   "kept": 13,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1770,9 +1773,9 @@
    "done": {}
   },
   "심리·생활|눈 내린 풍경": {
-   "kept": 38,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1800,18 +1803,18 @@
    "done": {}
   },
   "카페·음식·공간|샐러드": {
-   "kept": 38,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100,
+    "wikimedia": 150,
     "pixabay": 30,
     "openverse": 20
    },
    "done": {}
   },
   "반려동물|반려견 간식": {
-   "kept": 29,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1839,9 +1842,9 @@
    "done": {}
   },
   "카페·음식·공간|스테이크": {
-   "kept": 16,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1941,9 +1944,9 @@
    "done": {}
   },
   "심리·생활|빛이 드는 문": {
-   "kept": 22,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1962,11 +1965,11 @@
    "done": {}
   },
   "카페·음식·공간|과일 바구니": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
     "pixabay": 60,
     "openverse": 40,
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -2459,5 +2462,5 @@
    }
   }
  },
- "rr": 793
+ "rr": 834
 }
