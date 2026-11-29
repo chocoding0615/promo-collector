@@ -970,11 +970,11 @@
    "done": {}
   },
   "자기계발·루틴|포스트잇": {
-   "kept": 10,
+   "kept": 25,
    "offset": {
-    "wikimedia": 100,
-    "pixabay": 30,
-    "openverse": 20
+    "wikimedia": 150,
+    "pixabay": 60,
+    "openverse": 40
    },
    "done": {}
   },
@@ -1002,9 +1002,9 @@
    "done": {}
   },
   "책·독서|책갈피": {
-   "kept": 2,
+   "kept": 8,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1018,9 +1018,9 @@
    "done": {}
   },
   "인테리어·룸투어|소파": {
-   "kept": 28,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1087,9 +1087,9 @@
    "done": {}
   },
   "카페·음식·공간|마카롱": {
-   "kept": 15,
+   "kept": 27,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -2449,5 +2449,5 @@
    }
   }
  },
- "rr": 707
+ "rr": 724
 }
