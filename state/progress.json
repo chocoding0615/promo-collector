@@ -852,18 +852,20 @@
    "done": {}
   },
   "시즌·이벤트|여름 해변": {
-   "kept": 20,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
   "자기계발·루틴|스탠드 조명": {
-   "kept": 20,
+   "kept": 30,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -875,9 +877,9 @@
    "done": {}
   },
   "카페·음식·공간|베이글": {
-   "kept": 21,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -891,16 +893,16 @@
    "done": {}
   },
   "책·독서|만년필": {
-   "kept": 6,
+   "kept": 15,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "심리·생활|숲길": {
-   "kept": 33,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -909,7 +911,9 @@
    "offset": {
     "wikimedia": 36
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "건강·운동|물병": {
    "kept": 30,
@@ -928,9 +932,9 @@
    "done": {}
   },
   "문화·취미·전시|필름 카메라": {
-   "kept": 24,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -941,13 +945,15 @@
     "openverse": 1,
     "wikimedia": 30
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "쇼핑·선물|액세서리": {
-   "kept": 14,
+   "kept": 15,
    "offset": {
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2328,5 +2334,5 @@
    "done": {}
   }
  },
- "rr": 398
+ "rr": 411
 }
