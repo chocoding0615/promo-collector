@@ -804,9 +804,11 @@
    "done": {}
   },
   "인테리어·룸투어|책상 셋업": {
-   "kept": 11,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 83,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
@@ -820,32 +822,32 @@
    "done": {}
   },
   "뉴스·일반 배경|지구본": {
-   "kept": 17,
+   "kept": 27,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "문화·취미·전시|카메라": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "비즈니스·경제|돼지 저금통": {
-   "kept": 20,
+   "kept": 30,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "쇼핑·선물|화장품": {
    "kept": 14,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2326,5 +2328,5 @@
    "done": {}
   }
  },
- "rr": 392
+ "rr": 398
 }
