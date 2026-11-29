@@ -34,8 +34,8 @@ def english_name(place: str, session) -> tuple[str, str]:
     """한글 장소명 → (영어 이름, 메모). 전체 이름 → 마지막 낱말 순서로 위키데이터 검색."""
     tries = [place]
     parts = place.split()
-    if len(parts) > 1:
-        tries.append(parts[-1])
+    if len(parts) > 1:  # '군산 동국사' → '동국사 (군산)'(위키데이터 이름 꼴) → '동국사'
+        tries += [f"{parts[-1]} ({' '.join(parts[:-1])})", parts[-1]]
     for q in tries:
         try:
             r = session.get("https://www.wikidata.org/w/api.php", params={
