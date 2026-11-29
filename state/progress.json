@@ -1091,9 +1091,11 @@
    "done": {}
   },
   "카페·음식·공간|마카롱": {
-   "kept": 27,
+   "kept": 40,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1155,9 +1157,9 @@
    "done": {}
   },
   "비즈니스·경제|명함": {
-   "kept": 14,
+   "kept": 17,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -1180,9 +1182,9 @@
    "done": {}
   },
   "자기계발·루틴|달력": {
-   "kept": 7,
+   "kept": 12,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -1253,7 +1255,7 @@
   "문화·취미·전시|퍼즐": {
    "kept": 11,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -2469,5 +2471,5 @@
    }
   }
  },
- "rr": 1009
+ "rr": 1040
 }
