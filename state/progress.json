@@ -308,10 +308,11 @@
    "done": {}
   },
   "자기계발·루틴|모닝 커피와 책상": {
-   "kept": 7,
+   "kept": 15,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 30
+    "pixabay": 60,
+    "openverse": 16
    },
    "done": {
     "wikimedia": true
@@ -425,11 +426,11 @@
    }
   },
   "비즈니스·경제|차트 서류": {
-   "kept": 13,
+   "kept": 19,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -557,7 +558,7 @@
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -637,7 +638,7 @@
   "비즈니스·경제|동전": {
    "kept": 26,
    "offset": {
-    "wikimedia": 150
+    "wikimedia": 200
    },
    "done": {}
   },
@@ -2465,5 +2466,5 @@
    }
   }
  },
- "rr": 914
+ "rr": 963
 }
