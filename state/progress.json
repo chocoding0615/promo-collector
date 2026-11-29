@@ -1190,9 +1190,11 @@
    "done": {}
   },
   "카페·음식·공간|디저트 플레이팅": {
-   "kept": 1,
+   "kept": 6,
    "offset": {
-    "wikimedia": 5
+    "wikimedia": 5,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {
     "wikimedia": true
@@ -1208,9 +1210,9 @@
    "done": {}
   },
   "책·독서|오래된 책": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1245,18 +1247,18 @@
    "done": {}
   },
   "문화·취미·전시|퍼즐": {
-   "kept": 0,
+   "kept": 11,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
   "비즈니스·경제|서류": {
-   "kept": 23,
+   "kept": 27,
    "offset": {
     "pixabay": 60,
     "openverse": 40,
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1277,9 +1279,9 @@
    "done": {}
   },
   "자기계발·루틴|운동화": {
-   "kept": 20,
+   "kept": 28,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -2449,5 +2451,5 @@
    }
   }
  },
- "rr": 735
+ "rr": 748
 }
