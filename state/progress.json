@@ -662,7 +662,7 @@
    "kept": 14,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 60,
+    "pixabay": 90,
     "openverse": 10
    },
    "done": {
@@ -744,7 +744,7 @@
   "비즈니스·경제|지폐": {
    "kept": 10,
    "offset": {
-    "wikimedia": 300
+    "wikimedia": 350
    },
    "done": {}
   },
@@ -1006,9 +1006,9 @@
    "done": {}
   },
   "책·독서|책갈피": {
-   "kept": 14,
+   "kept": 24,
    "offset": {
-    "wikimedia": 300
+    "wikimedia": 350
    },
    "done": {}
   },
@@ -1157,9 +1157,9 @@
    "done": {}
   },
   "비즈니스·경제|명함": {
-   "kept": 27,
+   "kept": 29,
    "offset": {
-    "wikimedia": 300,
+    "wikimedia": 350,
     "pixabay": 30
    },
    "done": {}
@@ -2482,5 +2482,5 @@
    }
   }
  },
- "rr": 1851
+ "rr": 1916
 }
