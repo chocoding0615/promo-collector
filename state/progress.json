@@ -1098,16 +1098,18 @@
    "done": {}
   },
   "책·독서|창가 독서": {
-   "kept": 6,
+   "kept": 25,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100,
+    "openverse": 20,
+    "pixabay": 30
    },
    "done": {}
   },
   "심리·생활|바다 파도": {
-   "kept": 36,
+   "kept": 40,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -1128,25 +1130,25 @@
    "done": {}
   },
   "뉴스·일반 배경|공장": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "문화·취미·전시|보드게임": {
-   "kept": 16,
+   "kept": 21,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
   "비즈니스·경제|명함": {
-   "kept": 9,
+   "kept": 11,
    "offset": {
-    "wikimedia": 50
+    "wikimedia": 100
    },
    "done": {}
   },
@@ -2338,5 +2340,5 @@
    "done": {}
   }
  },
- "rr": 428
+ "rr": 436
 }
