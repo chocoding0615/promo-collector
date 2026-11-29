@@ -1432,18 +1432,21 @@
    "done": {}
   },
   "인테리어·룸투어|한옥 내부": {
-   "kept": 2,
+   "kept": 10,
    "offset": {
-    "wikimedia": 2
+    "wikimedia": 2,
+    "pixabay": 30
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "건강·운동|견과류": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 100,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1471,9 +1474,10 @@
    "done": {}
   },
   "쇼핑·선물|장바구니": {
-   "kept": 21,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1505,9 +1509,9 @@
    "done": {}
   },
   "카페·음식·공간|피자": {
-   "kept": 33,
+   "kept": 40,
    "offset": {
-    "wikimedia": 100,
+    "wikimedia": 150,
     "openverse": 20
    },
    "done": {}
@@ -1522,9 +1526,9 @@
    "done": {}
   },
   "책·독서|책 속 말린 꽃": {
-   "kept": 14,
+   "kept": 22,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1577,9 +1581,9 @@
    "done": {}
   },
   "쇼핑·선물|크리스마스 선물": {
-   "kept": 20,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -1636,14 +1640,16 @@
    "offset": {
     "wikimedia": 53
    },
-   "done": {}
+   "done": {
+    "wikimedia": true
+   }
   },
   "문화·취미·전시|그림 도구": {
-   "kept": 11,
+   "kept": 19,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -2453,5 +2459,5 @@
    }
   }
  },
- "rr": 765
+ "rr": 793
 }
