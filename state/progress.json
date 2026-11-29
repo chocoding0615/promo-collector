@@ -825,9 +825,9 @@
    "done": {}
   },
   "뉴스·일반 배경|지구본": {
-   "kept": 27,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -848,9 +848,11 @@
    "done": {}
   },
   "쇼핑·선물|화장품": {
-   "kept": 14,
+   "kept": 30,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
@@ -896,9 +898,9 @@
    "done": {}
   },
   "책·독서|만년필": {
-   "kept": 15,
+   "kept": 26,
    "offset": {
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -953,10 +955,10 @@
    }
   },
   "쇼핑·선물|액세서리": {
-   "kept": 15,
+   "kept": 25,
    "offset": {
     "openverse": 20,
-    "wikimedia": 100
+    "wikimedia": 150
    },
    "done": {}
   },
@@ -2447,5 +2449,5 @@
    }
   }
  },
- "rr": 688
+ "rr": 707
 }
