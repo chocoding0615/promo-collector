@@ -1289,10 +1289,10 @@
    "done": {}
   },
   "쇼핑·선물|카드와 봉투": {
-   "kept": 26,
+   "kept": 28,
    "offset": {
     "wikimedia": 20,
-    "pixabay": 300,
+    "pixabay": 330,
     "openverse": 22
    },
    "done": {
@@ -1775,7 +1775,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 13
+    "openverse": 14
    },
    "done": {
     "wikimedia": true
@@ -2509,5 +2509,5 @@
    }
   }
  },
- "rr": 13385
+ "rr": 13681
 }
