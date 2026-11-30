@@ -554,11 +554,11 @@
    }
   },
   "자기계발·루틴|다이어리": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 900
+    "wikimedia": 950
    },
    "done": {}
   },
@@ -703,11 +703,11 @@
    "done": {}
   },
   "심리·생활|포근한 담요": {
-   "kept": 35,
+   "kept": 40,
    "offset": {
     "wikimedia": 38,
     "openverse": 52,
-    "pixabay": 60
+    "pixabay": 90
    },
    "done": {
     "wikimedia": true,
@@ -722,9 +722,9 @@
    "done": {}
   },
   "건강·운동|건강한 샐러드": {
-   "kept": 14,
+   "kept": 16,
    "offset": {
-    "pixabay": 30,
+    "pixabay": 60,
     "openverse": 40,
     "wikimedia": 13
    },
@@ -962,7 +962,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 7,
+    "openverse": 8,
     "wikimedia": 30
    },
    "done": {
@@ -1211,11 +1211,11 @@
    "done": {}
   },
   "카페·음식·공간|디저트 플레이팅": {
-   "kept": 17,
+   "kept": 18,
    "offset": {
     "wikimedia": 5,
     "pixabay": 30,
-    "openverse": 120
+    "openverse": 140
    },
    "done": {
     "wikimedia": true
@@ -1438,11 +1438,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 11,
+   "kept": 12,
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 850
+    "wikimedia": 900
    },
    "done": {}
   },
@@ -2496,5 +2496,5 @@
    }
   }
  },
- "rr": 5097
+ "rr": 5393
 }
