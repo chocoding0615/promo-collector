@@ -558,7 +558,7 @@
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 600
+    "wikimedia": 650
    },
    "done": {}
   },
@@ -661,10 +661,10 @@
    "done": {}
   },
   "자기계발·루틴|정돈된 책상": {
-   "kept": 19,
+   "kept": 21,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 150,
+    "pixabay": 180,
     "openverse": 20
    },
    "done": {
@@ -747,10 +747,10 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 23,
+   "kept": 29,
    "offset": {
-    "wikimedia": 550,
-    "openverse": 20
+    "wikimedia": 600,
+    "openverse": 40
    },
    "done": {}
   },
@@ -1439,7 +1439,7 @@
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 550
+    "wikimedia": 600
    },
    "done": {}
   },
@@ -2493,5 +2493,5 @@
    }
   }
  },
- "rr": 3321
+ "rr": 3617
 }
