@@ -1779,7 +1779,8 @@
     "openverse": 21
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "문화·취미·전시|낚시": {
@@ -2510,5 +2511,5 @@
    }
   }
  },
- "rr": 15753
+ "rr": 16049
 }
