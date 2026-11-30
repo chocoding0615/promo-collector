@@ -925,10 +925,10 @@
    "done": {}
   },
   "인테리어·룸투어|조명 인테리어": {
-   "kept": 3,
+   "kept": 10,
    "offset": {
     "wikimedia": 36,
-    "pixabay": 60
+    "pixabay": 90
    },
    "done": {
     "wikimedia": true,
@@ -962,7 +962,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 11,
+    "openverse": 12,
     "wikimedia": 30
    },
    "done": {
@@ -1211,11 +1211,11 @@
    "done": {}
   },
   "카페·음식·공간|디저트 플레이팅": {
-   "kept": 25,
+   "kept": 29,
    "offset": {
     "wikimedia": 5,
     "pixabay": 30,
-    "openverse": 200
+    "openverse": 220
    },
    "done": {
     "wikimedia": true
@@ -1438,11 +1438,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 12,
+   "kept": 14,
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 1050
+    "wikimedia": 1100
    },
    "done": {}
   },
@@ -2496,5 +2496,5 @@
    }
   }
  },
- "rr": 6281
+ "rr": 6577
 }
