@@ -554,11 +554,11 @@
    }
   },
   "자기계발·루틴|다이어리": {
-   "kept": 10,
+   "kept": 11,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 400
+    "wikimedia": 450
    },
    "done": {}
   },
@@ -918,10 +918,12 @@
   "인테리어·룸투어|조명 인테리어": {
    "kept": 0,
    "offset": {
-    "wikimedia": 36
+    "wikimedia": 36,
+    "pixabay": 30
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "건강·운동|물병": {
@@ -951,7 +953,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 1,
+    "openverse": 2,
     "wikimedia": 30
    },
    "done": {
@@ -1006,9 +1008,10 @@
    "done": {}
   },
   "책·독서|책갈피": {
-   "kept": 24,
+   "kept": 30,
    "offset": {
-    "wikimedia": 350
+    "wikimedia": 400,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1157,9 +1160,9 @@
    "done": {}
   },
   "비즈니스·경제|명함": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
-    "wikimedia": 350,
+    "wikimedia": 400,
     "pixabay": 30
    },
    "done": {}
@@ -1183,9 +1186,9 @@
    "done": {}
   },
   "자기계발·루틴|달력": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
-    "wikimedia": 350,
+    "wikimedia": 400,
     "pixabay": 30,
     "openverse": 20
    },
@@ -1426,11 +1429,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 6,
+   "kept": 8,
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 350
+    "wikimedia": 400
    },
    "done": {}
   },
@@ -2484,5 +2487,5 @@
    }
   }
  },
- "rr": 2160
+ "rr": 2433
 }
