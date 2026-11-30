@@ -315,7 +315,8 @@
     "openverse": 48
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "여행|남산서울타워": {
@@ -448,7 +449,8 @@
     "pixabay": 4
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "자기계발·루틴|알람시계": {
@@ -550,7 +552,8 @@
     "wikimedia": 24
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "자기계발·루틴|다이어리": {
@@ -1286,10 +1289,10 @@
    "done": {}
   },
   "쇼핑·선물|카드와 봉투": {
-   "kept": 11,
+   "kept": 14,
    "offset": {
     "wikimedia": 20,
-    "pixabay": 90,
+    "pixabay": 120,
     "openverse": 22
    },
    "done": {
@@ -1446,7 +1449,7 @@
    "offset": {
     "openverse": 101,
     "pixabay": 60,
-    "wikimedia": 1900
+    "wikimedia": 1950
    },
    "done": {
     "openverse": true
@@ -1772,7 +1775,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 6
+    "openverse": 7
    },
    "done": {
     "wikimedia": true
@@ -2506,5 +2509,5 @@
    }
   }
  },
- "rr": 11313
+ "rr": 11609
 }
