@@ -558,7 +558,7 @@
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 450
+    "wikimedia": 500
    },
    "done": {}
   },
@@ -570,10 +570,10 @@
    "done": {}
   },
   "카페·음식·공간|창가 카페 좌석": {
-   "kept": 39,
+   "kept": 40,
    "offset": {
     "wikimedia": 49,
-    "pixabay": 90,
+    "pixabay": 120,
     "openverse": 24
    },
    "done": {
@@ -636,9 +636,11 @@
    "done": {}
   },
   "비즈니스·경제|동전": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
-    "wikimedia": 400
+    "wikimedia": 400,
+    "pixabay": 30,
+    "openverse": 20
    },
    "done": {}
   },
@@ -663,7 +665,7 @@
    "offset": {
     "wikimedia": 12,
     "pixabay": 90,
-    "openverse": 10
+    "openverse": 15
    },
    "done": {
     "wikimedia": true
@@ -703,7 +705,7 @@
    "kept": 26,
    "offset": {
     "wikimedia": 38,
-    "openverse": 32
+    "openverse": 52
    },
    "done": {
     "wikimedia": true
@@ -742,9 +744,9 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 10,
+   "kept": 11,
    "offset": {
-    "wikimedia": 400
+    "wikimedia": 450
    },
    "done": {}
   },
@@ -1429,11 +1431,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 8,
+   "kept": 9,
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 400
+    "wikimedia": 450
    },
    "done": {}
   },
@@ -2487,5 +2489,5 @@
    }
   }
  },
- "rr": 2433
+ "rr": 2729
 }
