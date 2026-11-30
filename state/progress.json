@@ -1776,7 +1776,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 20
+    "openverse": 21
    },
    "done": {
     "wikimedia": true
@@ -2510,5 +2510,5 @@
    }
   }
  },
- "rr": 15457
+ "rr": 15753
 }
