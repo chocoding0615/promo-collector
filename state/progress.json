@@ -1289,10 +1289,10 @@
    "done": {}
   },
   "쇼핑·선물|카드와 봉투": {
-   "kept": 28,
+   "kept": 30,
    "offset": {
     "wikimedia": 20,
-    "pixabay": 330,
+    "pixabay": 360,
     "openverse": 22
    },
    "done": {
@@ -1463,10 +1463,10 @@
    "done": {}
   },
   "인테리어·룸투어|한옥 내부": {
-   "kept": 28,
+   "kept": 30,
    "offset": {
     "wikimedia": 2,
-    "pixabay": 90
+    "pixabay": 120
    },
    "done": {
     "wikimedia": true,
@@ -1525,7 +1525,7 @@
    "kept": 17,
    "offset": {
     "wikimedia": 37,
-    "pixabay": 30,
+    "pixabay": 60,
     "openverse": 20
    },
    "done": {
@@ -1775,7 +1775,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 14
+    "openverse": 15
    },
    "done": {
     "wikimedia": true
@@ -2509,5 +2509,5 @@
    }
   }
  },
- "rr": 13681
+ "rr": 13977
 }
