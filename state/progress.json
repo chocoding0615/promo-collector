@@ -554,11 +554,11 @@
    }
   },
   "자기계발·루틴|다이어리": {
-   "kept": 12,
+   "kept": 15,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 700
+    "wikimedia": 750
    },
    "done": {}
   },
@@ -661,10 +661,10 @@
    "done": {}
   },
   "자기계발·루틴|정돈된 책상": {
-   "kept": 21,
+   "kept": 26,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 210,
+    "pixabay": 240,
     "openverse": 20
    },
    "done": {
@@ -961,7 +961,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 3,
+    "openverse": 4,
     "wikimedia": 30
    },
    "done": {
@@ -1210,11 +1210,11 @@
    "done": {}
   },
   "카페·음식·공간|디저트 플레이팅": {
-   "kept": 6,
+   "kept": 10,
    "offset": {
     "wikimedia": 5,
     "pixabay": 30,
-    "openverse": 40
+    "openverse": 60
    },
    "done": {
     "wikimedia": true
@@ -1441,7 +1441,7 @@
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 650
+    "wikimedia": 700
    },
    "done": {}
   },
@@ -2495,5 +2495,5 @@
    }
   }
  },
- "rr": 3913
+ "rr": 4209
 }
