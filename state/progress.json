@@ -312,7 +312,7 @@
    "offset": {
     "wikimedia": 12,
     "pixabay": 60,
-    "openverse": 16
+    "openverse": 32
    },
    "done": {
     "wikimedia": true
@@ -1286,10 +1286,10 @@
    "done": {}
   },
   "쇼핑·선물|카드와 봉투": {
-   "kept": 2,
+   "kept": 6,
    "offset": {
     "wikimedia": 20,
-    "pixabay": 30,
+    "pixabay": 60,
     "openverse": 22
    },
    "done": {
@@ -1446,7 +1446,7 @@
    "offset": {
     "openverse": 101,
     "pixabay": 60,
-    "wikimedia": 1800
+    "wikimedia": 1850
    },
    "done": {
     "openverse": true
@@ -1772,7 +1772,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 4
+    "openverse": 5
    },
    "done": {
     "wikimedia": true
@@ -2407,7 +2407,8 @@
     "openverse": 20
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "여행|융프라우": {
@@ -2448,7 +2449,8 @@
     "openverse": 60
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "wish|주문진해변": {
@@ -2504,5 +2506,5 @@
    }
   }
  },
- "rr": 10721
+ "rr": 11017
 }
