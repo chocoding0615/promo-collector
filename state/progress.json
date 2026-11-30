@@ -959,9 +959,9 @@
    "done": {}
   },
   "비즈니스·경제|주식 화면": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
-    "pixabay": 270,
+    "pixabay": 300,
     "openverse": 20,
     "wikimedia": 30
    },
@@ -1212,10 +1212,10 @@
    "done": {}
   },
   "카페·음식·공간|디저트 플레이팅": {
-   "kept": 34,
+   "kept": 40,
    "offset": {
     "wikimedia": 5,
-    "pixabay": 30,
+    "pixabay": 60,
     "openverse": 240
    },
    "done": {
@@ -1442,11 +1442,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 28,
+   "kept": 29,
    "offset": {
     "openverse": 101,
     "pixabay": 60,
-    "wikimedia": 1750
+    "wikimedia": 1800
    },
    "done": {
     "openverse": true
@@ -1561,7 +1561,8 @@
     "openverse": 20
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "심리·생활|공원 벤치": {
@@ -1771,7 +1772,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 3
+    "openverse": 4
    },
    "done": {
     "wikimedia": true
@@ -2403,7 +2404,7 @@
    "offset": {
     "wikimedia": 3,
     "pixabay": 30,
-    "openverse": 15
+    "openverse": 20
    },
    "done": {
     "wikimedia": true
@@ -2444,7 +2445,7 @@
    "offset": {
     "wikimedia": 41,
     "pixabay": 60,
-    "openverse": 40
+    "openverse": 60
    },
    "done": {
     "wikimedia": true
@@ -2503,5 +2504,5 @@
    }
   }
  },
- "rr": 10425
+ "rr": 10721
 }
