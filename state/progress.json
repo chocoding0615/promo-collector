@@ -925,10 +925,10 @@
    "done": {}
   },
   "인테리어·룸투어|조명 인테리어": {
-   "kept": 26,
+   "kept": 30,
    "offset": {
     "wikimedia": 36,
-    "pixabay": 240
+    "pixabay": 270
    },
    "done": {
     "wikimedia": true,
@@ -959,10 +959,10 @@
    "done": {}
   },
   "비즈니스·경제|주식 화면": {
-   "kept": 9,
+   "kept": 10,
    "offset": {
-    "pixabay": 30,
-    "openverse": 17,
+    "pixabay": 60,
+    "openverse": 18,
     "wikimedia": 30
    },
    "done": {
@@ -1441,11 +1441,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 22,
+   "kept": 24,
    "offset": {
-    "openverse": 80,
+    "openverse": 83,
     "pixabay": 60,
-    "wikimedia": 1350
+    "wikimedia": 1400
    },
    "done": {}
   },
@@ -1520,7 +1520,7 @@
    "offset": {
     "wikimedia": 37,
     "pixabay": 30,
-    "openverse": 6
+    "openverse": 8
    },
    "done": {
     "wikimedia": true
@@ -1554,7 +1554,7 @@
    "kept": 29,
    "offset": {
     "wikimedia": 184,
-    "openverse": 4
+    "openverse": 6
    },
    "done": {
     "wikimedia": true
@@ -2499,5 +2499,5 @@
    }
   }
  },
- "rr": 8057
+ "rr": 8353
 }
