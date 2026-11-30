@@ -558,7 +558,7 @@
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 350
+    "wikimedia": 400
    },
    "done": {}
   },
@@ -636,9 +636,9 @@
    "done": {}
   },
   "비즈니스·경제|동전": {
-   "kept": 28,
+   "kept": 29,
    "offset": {
-    "wikimedia": 350
+    "wikimedia": 400
    },
    "done": {}
   },
@@ -744,7 +744,7 @@
   "비즈니스·경제|지폐": {
    "kept": 10,
    "offset": {
-    "wikimedia": 350
+    "wikimedia": 400
    },
    "done": {}
   },
@@ -1442,10 +1442,10 @@
    "done": {}
   },
   "인테리어·룸투어|한옥 내부": {
-   "kept": 18,
+   "kept": 28,
    "offset": {
     "wikimedia": 2,
-    "pixabay": 60
+    "pixabay": 90
    },
    "done": {
     "wikimedia": true,
@@ -1505,7 +1505,7 @@
    "offset": {
     "wikimedia": 37,
     "pixabay": 30,
-    "openverse": 4
+    "openverse": 6
    },
    "done": {
     "wikimedia": true
@@ -1539,7 +1539,7 @@
    "kept": 29,
    "offset": {
     "wikimedia": 184,
-    "openverse": 2
+    "openverse": 4
    },
    "done": {
     "wikimedia": true
@@ -1752,7 +1752,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 1
+    "openverse": 2
    },
    "done": {
     "wikimedia": true
@@ -2056,14 +2056,16 @@
     "wikimedia": 49
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "여행|여수 밤바다": {
    "kept": 0,
    "offset": {},
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "카페·음식·공간|칵테일": {
@@ -2382,7 +2384,7 @@
    "offset": {
     "wikimedia": 3,
     "pixabay": 30,
-    "openverse": 5
+    "openverse": 10
    },
    "done": {
     "wikimedia": true
@@ -2482,5 +2484,5 @@
    }
   }
  },
- "rr": 1949
+ "rr": 2160
 }
