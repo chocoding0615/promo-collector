@@ -925,10 +925,10 @@
    "done": {}
   },
   "인테리어·룸투어|조명 인테리어": {
-   "kept": 23,
+   "kept": 26,
    "offset": {
     "wikimedia": 36,
-    "pixabay": 210
+    "pixabay": 240
    },
    "done": {
     "wikimedia": true,
@@ -962,7 +962,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 16,
+    "openverse": 17,
     "wikimedia": 30
    },
    "done": {
@@ -1441,11 +1441,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 19,
+   "kept": 22,
    "offset": {
-    "openverse": 60,
+    "openverse": 80,
     "pixabay": 60,
-    "wikimedia": 1300
+    "wikimedia": 1350
    },
    "done": {}
   },
@@ -2499,5 +2499,5 @@
    }
   }
  },
- "rr": 7761
+ "rr": 8057
 }
