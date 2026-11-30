@@ -1522,10 +1522,10 @@
    "done": {}
   },
   "자기계발·루틴|명상 쿠션": {
-   "kept": 24,
+   "kept": 30,
    "offset": {
     "wikimedia": 37,
-    "pixabay": 90,
+    "pixabay": 120,
     "openverse": 20
    },
    "done": {
@@ -1558,10 +1558,11 @@
    "done": {}
   },
   "책·독서|책 속 말린 꽃": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
     "wikimedia": 184,
-    "openverse": 20
+    "openverse": 20,
+    "pixabay": 30
    },
    "done": {
     "wikimedia": true,
@@ -1775,7 +1776,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 16
+    "openverse": 17
    },
    "done": {
     "wikimedia": true
@@ -2509,5 +2510,5 @@
    }
   }
  },
- "rr": 14273
+ "rr": 14569
 }
