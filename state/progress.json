@@ -959,14 +959,15 @@
    "done": {}
   },
   "비즈니스·경제|주식 화면": {
-   "kept": 18,
+   "kept": 19,
    "offset": {
-    "pixabay": 120,
+    "pixabay": 150,
     "openverse": 20,
     "wikimedia": 30
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "쇼핑·선물|액세서리": {
@@ -1443,9 +1444,9 @@
   "책·독서|일기장": {
    "kept": 25,
    "offset": {
-    "openverse": 89,
+    "openverse": 92,
     "pixabay": 60,
-    "wikimedia": 1500
+    "wikimedia": 1550
    },
    "done": {}
   },
@@ -1520,7 +1521,7 @@
    "offset": {
     "wikimedia": 37,
     "pixabay": 30,
-    "openverse": 12
+    "openverse": 14
    },
    "done": {
     "wikimedia": true
@@ -1554,7 +1555,7 @@
    "kept": 29,
    "offset": {
     "wikimedia": 184,
-    "openverse": 10
+    "openverse": 12
    },
    "done": {
     "wikimedia": true
@@ -2499,5 +2500,5 @@
    }
   }
  },
- "rr": 8945
+ "rr": 9241
 }
