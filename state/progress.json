@@ -1522,10 +1522,10 @@
    "done": {}
   },
   "자기계발·루틴|명상 쿠션": {
-   "kept": 17,
+   "kept": 24,
    "offset": {
     "wikimedia": 37,
-    "pixabay": 60,
+    "pixabay": 90,
     "openverse": 20
    },
    "done": {
@@ -1775,7 +1775,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 15
+    "openverse": 16
    },
    "done": {
     "wikimedia": true
@@ -2509,5 +2509,5 @@
    }
   }
  },
- "rr": 13977
+ "rr": 14273
 }
