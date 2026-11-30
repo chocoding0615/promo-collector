@@ -312,7 +312,7 @@
    "offset": {
     "wikimedia": 12,
     "pixabay": 60,
-    "openverse": 32
+    "openverse": 48
    },
    "done": {
     "wikimedia": true
@@ -1286,10 +1286,10 @@
    "done": {}
   },
   "쇼핑·선물|카드와 봉투": {
-   "kept": 6,
+   "kept": 11,
    "offset": {
     "wikimedia": 20,
-    "pixabay": 60,
+    "pixabay": 90,
     "openverse": 22
    },
    "done": {
@@ -1446,7 +1446,7 @@
    "offset": {
     "openverse": 101,
     "pixabay": 60,
-    "wikimedia": 1850
+    "wikimedia": 1900
    },
    "done": {
     "openverse": true
@@ -1772,7 +1772,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 5
+    "openverse": 6
    },
    "done": {
     "wikimedia": true
@@ -2506,5 +2506,5 @@
    }
   }
  },
- "rr": 11017
+ "rr": 11313
 }
