@@ -959,9 +959,9 @@
    "done": {}
   },
   "비즈니스·경제|주식 화면": {
-   "kept": 27,
+   "kept": 29,
    "offset": {
-    "pixabay": 240,
+    "pixabay": 270,
     "openverse": 20,
     "wikimedia": 30
    },
@@ -1442,13 +1442,15 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 27,
+   "kept": 28,
    "offset": {
     "openverse": 101,
     "pixabay": 60,
-    "wikimedia": 1700
+    "wikimedia": 1750
    },
-   "done": {}
+   "done": {
+    "openverse": true
+   }
   },
   "심리·생활|들판": {
    "kept": 40,
@@ -1524,7 +1526,8 @@
     "openverse": 20
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "여행|감천문화마을": {
@@ -1555,7 +1558,7 @@
    "kept": 29,
    "offset": {
     "wikimedia": 184,
-    "openverse": 18
+    "openverse": 20
    },
    "done": {
     "wikimedia": true
@@ -1768,7 +1771,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 2
+    "openverse": 3
    },
    "done": {
     "wikimedia": true
@@ -2400,7 +2403,7 @@
    "offset": {
     "wikimedia": 3,
     "pixabay": 30,
-    "openverse": 10
+    "openverse": 15
    },
    "done": {
     "wikimedia": true
@@ -2500,5 +2503,5 @@
    }
   }
  },
- "rr": 10129
+ "rr": 10425
 }
