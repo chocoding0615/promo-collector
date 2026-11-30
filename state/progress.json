@@ -558,7 +558,7 @@
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 550
+    "wikimedia": 600
    },
    "done": {}
   },
@@ -661,14 +661,15 @@
    "done": {}
   },
   "자기계발·루틴|정돈된 책상": {
-   "kept": 17,
+   "kept": 19,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 120,
+    "pixabay": 150,
     "openverse": 20
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "여행|청계천": {
@@ -727,7 +728,8 @@
     "wikimedia": 13
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "뉴스·일반 배경|회의실": {
@@ -745,9 +747,10 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 14,
+   "kept": 23,
    "offset": {
-    "wikimedia": 500
+    "wikimedia": 550,
+    "openverse": 20
    },
    "done": {}
   },
@@ -1436,7 +1439,7 @@
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 500
+    "wikimedia": 550
    },
    "done": {}
   },
@@ -2490,5 +2493,5 @@
    }
   }
  },
- "rr": 3025
+ "rr": 3321
 }
