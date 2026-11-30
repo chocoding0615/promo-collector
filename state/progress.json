@@ -554,11 +554,11 @@
    }
   },
   "자기계발·루틴|다이어리": {
-   "kept": 11,
+   "kept": 12,
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 650
+    "wikimedia": 700
    },
    "done": {}
   },
@@ -664,7 +664,7 @@
    "kept": 21,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 180,
+    "pixabay": 210,
     "openverse": 20
    },
    "done": {
@@ -747,12 +747,14 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
-    "wikimedia": 600,
+    "wikimedia": 650,
     "openverse": 40
    },
-   "done": {}
+   "done": {
+    "openverse": true
+   }
   },
   "쇼핑·선물|향수": {
    "kept": 30,
@@ -959,7 +961,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 2,
+    "openverse": 3,
     "wikimedia": 30
    },
    "done": {
@@ -1212,7 +1214,7 @@
    "offset": {
     "wikimedia": 5,
     "pixabay": 30,
-    "openverse": 20
+    "openverse": 40
    },
    "done": {
     "wikimedia": true
@@ -1439,7 +1441,7 @@
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 600
+    "wikimedia": 650
    },
    "done": {}
   },
@@ -2493,5 +2495,5 @@
    }
   }
  },
- "rr": 3617
+ "rr": 3913
 }
