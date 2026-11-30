@@ -722,9 +722,9 @@
    "done": {}
   },
   "건강·운동|건강한 샐러드": {
-   "kept": 16,
+   "kept": 22,
    "offset": {
-    "pixabay": 60,
+    "pixabay": 90,
     "openverse": 40,
     "wikimedia": 13
    },
@@ -962,7 +962,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 8,
+    "openverse": 9,
     "wikimedia": 30
    },
    "done": {
@@ -1211,11 +1211,11 @@
    "done": {}
   },
   "카페·음식·공간|디저트 플레이팅": {
-   "kept": 18,
+   "kept": 20,
    "offset": {
     "wikimedia": 5,
     "pixabay": 30,
-    "openverse": 140
+    "openverse": 160
    },
    "done": {
     "wikimedia": true
@@ -1442,7 +1442,7 @@
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 900
+    "wikimedia": 950
    },
    "done": {}
   },
@@ -2496,5 +2496,5 @@
    }
   }
  },
- "rr": 5393
+ "rr": 5689
 }
