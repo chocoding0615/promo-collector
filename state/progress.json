@@ -1292,7 +1292,7 @@
    "kept": 26,
    "offset": {
     "wikimedia": 20,
-    "pixabay": 270,
+    "pixabay": 300,
     "openverse": 22
    },
    "done": {
@@ -1775,7 +1775,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 12
+    "openverse": 13
    },
    "done": {
     "wikimedia": true
@@ -2509,5 +2509,5 @@
    }
   }
  },
- "rr": 13089
+ "rr": 13385
 }
