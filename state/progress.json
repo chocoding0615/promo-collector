@@ -925,10 +925,10 @@
    "done": {}
   },
   "인테리어·룸투어|조명 인테리어": {
-   "kept": 0,
+   "kept": 3,
    "offset": {
     "wikimedia": 36,
-    "pixabay": 30
+    "pixabay": 60
    },
    "done": {
     "wikimedia": true,
@@ -962,7 +962,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 10,
+    "openverse": 11,
     "wikimedia": 30
    },
    "done": {
@@ -1215,7 +1215,7 @@
    "offset": {
     "wikimedia": 5,
     "pixabay": 30,
-    "openverse": 180
+    "openverse": 200
    },
    "done": {
     "wikimedia": true
@@ -1442,7 +1442,7 @@
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 1000
+    "wikimedia": 1050
    },
    "done": {}
   },
@@ -2496,5 +2496,5 @@
    }
   }
  },
- "rr": 5985
+ "rr": 6281
 }
