@@ -558,7 +558,7 @@
    "offset": {
     "pixabay": 30,
     "openverse": 20,
-    "wikimedia": 500
+    "wikimedia": 550
    },
    "done": {}
   },
@@ -661,11 +661,11 @@
    "done": {}
   },
   "자기계발·루틴|정돈된 책상": {
-   "kept": 14,
+   "kept": 17,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 90,
-    "openverse": 15
+    "pixabay": 120,
+    "openverse": 20
    },
    "done": {
     "wikimedia": true
@@ -708,7 +708,8 @@
     "openverse": 52
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "인테리어·룸투어|식물 인테리어": {
@@ -722,7 +723,7 @@
    "kept": 14,
    "offset": {
     "pixabay": 30,
-    "openverse": 20,
+    "openverse": 40,
     "wikimedia": 13
    },
    "done": {
@@ -744,9 +745,9 @@
    "done": {}
   },
   "비즈니스·경제|지폐": {
-   "kept": 11,
+   "kept": 14,
    "offset": {
-    "wikimedia": 450
+    "wikimedia": 500
    },
    "done": {}
   },
@@ -1431,11 +1432,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 9,
+   "kept": 10,
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 450
+    "wikimedia": 500
    },
    "done": {}
   },
@@ -2489,5 +2490,5 @@
    }
   }
  },
- "rr": 2729
+ "rr": 3025
 }
