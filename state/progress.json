@@ -1699,10 +1699,10 @@
    "done": {}
   },
   "카페·음식·공간|김치찌개": {
-   "kept": 30,
+   "kept": 37,
    "offset": {
     "wikimedia": 44,
-    "pixabay": 90
+    "pixabay": 120
    },
    "done": {
     "wikimedia": true,
@@ -1776,7 +1776,7 @@
   "뉴스·일반 배경|술잔과 자동차 키": {
    "kept": 0,
    "offset": {
-    "openverse": 18
+    "openverse": 19
    },
    "done": {
     "wikimedia": true
@@ -2510,5 +2510,5 @@
    }
   }
  },
- "rr": 14865
+ "rr": 15161
 }
