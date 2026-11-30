@@ -925,10 +925,10 @@
    "done": {}
   },
   "인테리어·룸투어|조명 인테리어": {
-   "kept": 14,
+   "kept": 17,
    "offset": {
     "wikimedia": 36,
-    "pixabay": 120
+    "pixabay": 150
    },
    "done": {
     "wikimedia": true,
@@ -962,7 +962,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 13,
+    "openverse": 14,
     "wikimedia": 30
    },
    "done": {
@@ -1218,7 +1218,8 @@
     "openverse": 240
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "반려동물|햄스터": {
@@ -1287,7 +1288,8 @@
    "kept": 2,
    "offset": {
     "wikimedia": 20,
-    "pixabay": 30
+    "pixabay": 30,
+    "openverse": 11
    },
    "done": {
     "wikimedia": true
@@ -1438,11 +1440,11 @@
    "done": {}
   },
   "책·독서|일기장": {
-   "kept": 14,
+   "kept": 16,
    "offset": {
     "openverse": 40,
     "pixabay": 60,
-    "wikimedia": 1150
+    "wikimedia": 1200
    },
    "done": {}
   },
@@ -2496,5 +2498,5 @@
    }
   }
  },
- "rr": 6873
+ "rr": 7169
 }
