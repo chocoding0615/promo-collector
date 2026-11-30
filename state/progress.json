@@ -925,10 +925,10 @@
    "done": {}
   },
   "인테리어·룸투어|조명 인테리어": {
-   "kept": 19,
+   "kept": 23,
    "offset": {
     "wikimedia": 36,
-    "pixabay": 180
+    "pixabay": 210
    },
    "done": {
     "wikimedia": true,
@@ -962,7 +962,7 @@
    "kept": 9,
    "offset": {
     "pixabay": 30,
-    "openverse": 15,
+    "openverse": 16,
     "wikimedia": 30
    },
    "done": {
@@ -1292,7 +1292,8 @@
     "openverse": 22
    },
    "done": {
-    "wikimedia": true
+    "wikimedia": true,
+    "openverse": true
    }
   },
   "시즌·이벤트|발렌타인 초콜릿": {
@@ -1442,9 +1443,9 @@
   "책·독서|일기장": {
    "kept": 19,
    "offset": {
-    "openverse": 40,
+    "openverse": 60,
     "pixabay": 60,
-    "wikimedia": 1250
+    "wikimedia": 1300
    },
    "done": {}
   },
@@ -2498,5 +2499,5 @@
    }
   }
  },
- "rr": 7465
+ "rr": 7761
 }
