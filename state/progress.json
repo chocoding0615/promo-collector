@@ -2345,9 +2345,9 @@
    "done": {}
   },
   "뉴스·일반 배경|해킹": {
-   "kept": 27,
+   "kept": 30,
    "offset": {
-    "pixabay": 450
+    "pixabay": 480
    },
    "done": {
     "wikimedia": true,
@@ -2407,10 +2407,10 @@
    "done": {}
   },
   "뉴스·일반 배경|시험장 책상": {
-   "kept": 6,
+   "kept": 9,
    "offset": {
     "wikimedia": 3,
-    "pixabay": 30,
+    "pixabay": 60,
     "openverse": 20
    },
    "done": {
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 26705
+ "rr": 27001
 }
