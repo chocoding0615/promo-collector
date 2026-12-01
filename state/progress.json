@@ -1774,10 +1774,10 @@
    "done": {}
   },
   "뉴스·일반 배경|술잔과 자동차 키": {
-   "kept": 25,
+   "kept": 30,
    "offset": {
     "openverse": 21,
-    "pixabay": 180
+    "pixabay": 210
    },
    "done": {
     "wikimedia": true,
@@ -2079,7 +2079,8 @@
   "뉴스·일반 배경|판사봉": {
    "kept": 11,
    "offset": {
-    "wikimedia": 49
+    "wikimedia": 49,
+    "pixabay": 30
    },
    "done": {
     "wikimedia": true,
@@ -2512,5 +2513,5 @@
    }
   }
  },
- "rr": 17825
+ "rr": 18121
 }
