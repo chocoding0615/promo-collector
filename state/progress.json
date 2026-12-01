@@ -1774,10 +1774,10 @@
    "done": {}
   },
   "뉴스·일반 배경|술잔과 자동차 키": {
-   "kept": 10,
+   "kept": 11,
    "offset": {
     "openverse": 21,
-    "pixabay": 60
+    "pixabay": 90
    },
    "done": {
     "wikimedia": true,
@@ -2512,5 +2512,5 @@
    }
   }
  },
- "rr": 16641
+ "rr": 16937
 }
