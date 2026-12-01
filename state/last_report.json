@@ -1,17 +1,16 @@
 {
-  "kept": 5,
-  "rejected": 6,
-  "uploaded": 5,
+  "kept": 0,
+  "rejected": 11,
+  "uploaded": 0,
   "reasons": {
-    "그림·삽화·AI풍": 6,
+    "그림·삽화·AI풍": 11,
+    "글자·로고·워터마크": 5,
     "얼굴 있음": 2
   },
   "by_source": {
     "pixabay": 11
   },
-  "kept_by_source": {
-    "pixabay": 5
-  },
+  "kept_by_source": {},
   "caps": {
     "wikimedia": 125,
     "pixabay": 11,
@@ -36,5 +35,5 @@
     "pixabay": 11,
     "openverse": 0
   },
-  "at": "2026-12-01T03:27:16.715595+00:00"
+  "at": "2026-12-01T03:57:53.485663+00:00"
 }
