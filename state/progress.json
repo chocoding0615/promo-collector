@@ -2165,10 +2165,10 @@
    "done": {}
   },
   "뉴스·일반 배경|원화 지폐": {
-   "kept": 17,
+   "kept": 20,
    "offset": {
     "wikimedia": 200,
-    "pixabay": 90
+    "pixabay": 120
    },
    "done": {
     "openverse": true,
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 20489
+ "rr": 20785
 }
