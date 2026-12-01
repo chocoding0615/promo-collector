@@ -2449,10 +2449,10 @@
    "done": {}
   },
   "뉴스·일반 배경|빈 사무실": {
-   "kept": 23,
+   "kept": 25,
    "offset": {
     "wikimedia": 41,
-    "pixabay": 90,
+    "pixabay": 120,
     "openverse": 60
    },
    "done": {
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 28185
+ "rr": 28481
 }
