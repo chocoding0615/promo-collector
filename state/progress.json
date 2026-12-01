@@ -2077,10 +2077,10 @@
    "done": {}
   },
   "뉴스·일반 배경|판사봉": {
-   "kept": 21,
+   "kept": 30,
    "offset": {
     "wikimedia": 49,
-    "pixabay": 153
+    "pixabay": 183
    },
    "done": {
     "wikimedia": true,
@@ -2168,7 +2168,7 @@
    "kept": 15,
    "offset": {
     "wikimedia": 200,
-    "pixabay": 30
+    "pixabay": 60
    },
    "done": {
     "openverse": true,
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 19897
+ "rr": 20193
 }
