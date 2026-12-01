@@ -2452,7 +2452,7 @@
    "kept": 25,
    "offset": {
     "wikimedia": 41,
-    "pixabay": 150,
+    "pixabay": 180,
     "openverse": 60
    },
    "done": {
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 28777
+ "rr": 29073
 }
