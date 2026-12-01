@@ -1,16 +1,17 @@
 {
-  "kept": 6,
-  "rejected": 5,
-  "uploaded": 6,
+  "kept": 5,
+  "rejected": 6,
+  "uploaded": 5,
   "reasons": {
     "그림·삽화·AI풍": 5,
-    "얼굴 있음": 1
+    "얼굴 있음": 1,
+    "글자·로고·워터마크": 1
   },
   "by_source": {
     "pixabay": 11
   },
   "kept_by_source": {
-    "pixabay": 6
+    "pixabay": 5
   },
   "caps": {
     "wikimedia": 125,
@@ -29,6 +30,7 @@
   },
   "wishes": 0,
   "reject_samples": [
+    "얼굴 있음",
     "그림·삽화·AI풍"
   ],
   "took": {
@@ -36,5 +38,5 @@
     "pixabay": 11,
     "openverse": 0
   },
-  "at": "2026-12-01T02:27:09.937957+00:00"
+  "at": "2026-12-01T02:57:12.444728+00:00"
 }
