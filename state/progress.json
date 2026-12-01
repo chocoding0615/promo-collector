@@ -2407,10 +2407,10 @@
    "done": {}
   },
   "뉴스·일반 배경|시험장 책상": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
     "wikimedia": 3,
-    "pixabay": 150,
+    "pixabay": 180,
     "openverse": 20
    },
    "done": {
@@ -2449,10 +2449,10 @@
    "done": {}
   },
   "뉴스·일반 배경|빈 사무실": {
-   "kept": 21,
+   "kept": 23,
    "offset": {
     "wikimedia": 41,
-    "pixabay": 60,
+    "pixabay": 90,
     "openverse": 60
    },
    "done": {
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 27889
+ "rr": 28185
 }
