@@ -2407,10 +2407,10 @@
    "done": {}
   },
   "뉴스·일반 배경|시험장 책상": {
-   "kept": 14,
+   "kept": 23,
    "offset": {
     "wikimedia": 3,
-    "pixabay": 90,
+    "pixabay": 120,
     "openverse": 20
    },
    "done": {
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 27297
+ "rr": 27593
 }
