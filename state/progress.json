@@ -2345,9 +2345,9 @@
    "done": {}
   },
   "뉴스·일반 배경|해킹": {
-   "kept": 5,
+   "kept": 6,
    "offset": {
-    "pixabay": 150
+    "pixabay": 180
    },
    "done": {
     "wikimedia": true,
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 23745
+ "rr": 24041
 }
