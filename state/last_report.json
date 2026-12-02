@@ -1,17 +1,15 @@
 {
-  "kept": 1,
+  "kept": 0,
   "rejected": 5,
-  "uploaded": 1,
+  "uploaded": 0,
   "reasons": {
     "중복": 3,
     "그림·삽화·AI풍": 2
   },
   "by_source": {
-    "pixabay": 6
+    "pixabay": 5
   },
-  "kept_by_source": {
-    "pixabay": 1
-  },
+  "kept_by_source": {},
   "caps": {
     "wikimedia": 125,
     "pixabay": 11,
@@ -33,8 +31,8 @@
   ],
   "took": {
     "wikimedia": 0,
-    "pixabay": 6,
+    "pixabay": 5,
     "openverse": 0
   },
-  "at": "2026-12-02T03:01:15.656577+00:00"
+  "at": "2026-12-02T03:31:43.580876+00:00"
 }
