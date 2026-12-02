@@ -1,13 +1,21 @@
 {
-  "kept": 0,
-  "rejected": 0,
-  "uploaded": 0,
-  "reasons": {},
-  "by_source": {},
-  "kept_by_source": {},
+  "kept": 2,
+  "rejected": 9,
+  "uploaded": 2,
+  "reasons": {
+    "중복": 1,
+    "그림·삽화·AI풍": 8,
+    "얼굴 있음": 1
+  },
+  "by_source": {
+    "pixabay": 11
+  },
+  "kept_by_source": {
+    "pixabay": 2
+  },
   "caps": {
     "wikimedia": 125,
-    "pixabay": 0,
+    "pixabay": 11,
     "openverse": 7
   },
   "skipped_sources": [],
@@ -21,11 +29,13 @@
     "주제와 약함": 0
   },
   "wishes": 0,
-  "reject_samples": [],
+  "reject_samples": [
+    "그림·삽화·AI풍"
+  ],
   "took": {
     "wikimedia": 0,
-    "pixabay": 0,
+    "pixabay": 11,
     "openverse": 0
   },
-  "at": "2026-12-01T23:30:42.503556+00:00"
+  "at": "2026-12-02T00:01:16.736743+00:00"
 }
