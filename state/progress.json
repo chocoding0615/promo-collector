@@ -308,10 +308,10 @@
    "done": {}
   },
   "자기계발·루틴|모닝 커피와 책상": {
-   "kept": 15,
+   "kept": 17,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 60,
+    "pixabay": 90,
     "openverse": 48
    },
    "done": {
@@ -2449,10 +2449,10 @@
    "done": {}
   },
   "뉴스·일반 배경|빈 사무실": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
     "wikimedia": 41,
-    "pixabay": 270,
+    "pixabay": 300,
     "openverse": 60
    },
    "done": {
@@ -2513,5 +2513,5 @@
    }
   }
  },
- "rr": 30257
+ "rr": 30553
 }
