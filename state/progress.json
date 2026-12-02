@@ -555,7 +555,8 @@
    },
    "done": {
     "wikimedia": true,
-    "openverse": true
+    "openverse": true,
+    "pixabay": true
    }
   },
   "자기계발·루틴|다이어리": {
@@ -2515,5 +2516,5 @@
    }
   }
  },
- "rr": 40617
+ "rr": 40913
 }
