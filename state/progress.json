@@ -450,7 +450,8 @@
    },
    "done": {
     "wikimedia": true,
-    "openverse": true
+    "openverse": true,
+    "pixabay": true
    }
   },
   "자기계발·루틴|알람시계": {
@@ -550,7 +551,7 @@
    "kept": 2,
    "offset": {
     "wikimedia": 24,
-    "pixabay": 7
+    "pixabay": 8
    },
    "done": {
     "wikimedia": true,
@@ -2514,5 +2515,5 @@
    }
   }
  },
- "rr": 33809
+ "rr": 34105
 }
