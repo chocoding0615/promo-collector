@@ -308,10 +308,10 @@
    "done": {}
   },
   "자기계발·루틴|모닝 커피와 책상": {
-   "kept": 29,
+   "kept": 30,
    "offset": {
     "wikimedia": 12,
-    "pixabay": 210,
+    "pixabay": 240,
     "openverse": 48
    },
    "done": {
@@ -446,7 +446,7 @@
    "kept": 4,
    "offset": {
     "wikimedia": 11,
-    "pixabay": 4
+    "pixabay": 8
    },
    "done": {
     "wikimedia": true,
@@ -549,7 +549,8 @@
   "시즌·이벤트|송편": {
    "kept": 2,
    "offset": {
-    "wikimedia": 24
+    "wikimedia": 24,
+    "pixabay": 1
    },
    "done": {
     "wikimedia": true,
@@ -2513,5 +2514,5 @@
    }
   }
  },
- "rr": 31737
+ "rr": 32033
 }
