@@ -25,13 +25,11 @@
     "주제와 약함": 0
   },
   "wishes": 0,
-  "reject_samples": [
-    "그림·삽화·AI풍"
-  ],
+  "reject_samples": [],
   "took": {
     "wikimedia": 0,
     "pixabay": 1,
     "openverse": 0
   },
-  "at": "2026-12-02T08:33:14.927118+00:00"
+  "at": "2026-12-02T09:03:04.497578+00:00"
 }

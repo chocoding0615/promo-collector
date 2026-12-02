@@ -551,7 +551,7 @@
    "kept": 2,
    "offset": {
     "wikimedia": 24,
-    "pixabay": 12
+    "pixabay": 13
    },
    "done": {
     "wikimedia": true,
@@ -2515,5 +2515,5 @@
    }
   }
  },
- "rr": 35289
+ "rr": 35585
 }
