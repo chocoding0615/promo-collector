@@ -11,8 +11,11 @@
     "openverse": 7
   },
   "skipped_sources": [],
-  "policy_changes": [],
-  "error_rates": {},
+  "errors": [
+    "known_phashes: HttpError",
+    "judgments: HttpError: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/1uXWDyfeXpMMy-hWw1OQscsy5bRVE93EMI6gFIvpRdI",
+    "wishes: HttpError: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/1uXWDyfeXpMMy-hWw1OQscsy5bRVE93EMI6gFIvpRdI"
+  ],
   "policy_levels": {
     "그림·삽화·AI풍": 0,
     "얼굴 있음": 0,
@@ -27,5 +30,5 @@
     "pixabay": 0,
     "openverse": 0
   },
-  "at": "2026-12-04T10:22:37.132505+00:00"
+  "at": "2026-12-04T10:53:01.041723+00:00"
 }
