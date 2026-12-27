@@ -13,7 +13,7 @@
   "skipped_sources": [],
   "errors": [
     "known_phashes: HttpError",
-    "judgments: HttpError: <HttpError 503 when requesting https://sheets.googleapis.com/v4/spreadsheets/1uXWDyfeXpMMy-hWw1OQscsy5bRVE93EMI6gFIvpRdI",
+    "judgments: HttpError: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/1uXWDyfeXpMMy-hWw1OQscsy5bRVE93EMI6gFIvpRdI",
     "wishes: HttpError: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/1uXWDyfeXpMMy-hWw1OQscsy5bRVE93EMI6gFIvpRdI"
   ],
   "policy_levels": {
@@ -30,5 +30,5 @@
     "pixabay": 0,
     "openverse": 0
   },
-  "at": "2026-12-27T21:08:46.279310+00:00"
+  "at": "2026-12-27T21:39:03.351557+00:00"
 }
